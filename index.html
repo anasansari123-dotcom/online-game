@@ -4,6 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Sky Dash — Endless Runner</title>
+<meta name="description" content="Sky Dash — endless runner game. Developed by Mohd Anas.">
+<meta name="author" content="Mohd Anas">
+<meta name="theme-color" content="#140f35">
+<link rel="icon" type="image/png" href="assets/icon-512.png">
+<link rel="apple-touch-icon" href="assets/icon-512.png">
+<link rel="manifest" href="manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Sky Dash">
 <style>
   html,body{margin:0;height:100%;background:#0d0b1e;overflow:hidden;touch-action:none;
     font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;user-select:none;-webkit-user-select:none}
@@ -668,9 +677,8 @@ function drawHUD() {
 function hudBody(W) {
   const face = state === 'dying' ? 'angry' : magnet > 0 ? 'cool' : 'normal';
   drawFace(face, 44, 44, 26, shield ? '#6ee7ff' : '#ffd166');
-  text(PLAYER_NAME, 80, 24, 12, '#ffd166', 'left', 800);
-  text(String(score), 80, 46, 28);
-  text(`${Math.floor(dist / 50)} m`, 82, 70, 14, '#d9c8ff', 'left', 600);
+  text(String(score), 80, 36, 30);
+  text(`${Math.floor(dist / 50)} m`, 82, 62, 14, '#d9c8ff', 'left', 600);
   // coins
   ctx.fillStyle = '#ffd84d'; ctx.beginPath(); ctx.arc(W / 2 - 22, 34, 11, 0, 7); ctx.fill();
   ctx.fillStyle = '#c98a00'; ctx.beginPath(); ctx.arc(W / 2 - 22, 34, 6, 0, 7); ctx.fill();
